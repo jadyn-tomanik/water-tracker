@@ -108,7 +108,8 @@ body {
   align-items: center;
   justify-content: center;
   gap: 12px;
-  width: 400px;
+  width: 100%;
+  max-width: 430px;
   margin: 0 auto 16px;
   align-self: center;
   padding: 12px 22px;
