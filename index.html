@@ -10,7 +10,7 @@
   <title>Starter PWA</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="apple-touch-icon" href="bottle.png" />
+<link rel="apple-touch-icon" href="pengiun.png" />
 </head>
 
 <body>
@@ -21,6 +21,7 @@
 </header>
 
 <section class="tracker-card">
+<p class="progress">Progress Today:</p>
   <div class="ring-wrap">
     <svg class="water-ring" viewBox="0 0 160 160" aria-label="Daily water progress">
       <circle class="ring-bg" cx="80" cy="80" r="66" />
@@ -32,32 +33,36 @@
     </div>
   </div>
 
-  <div class="quick-dock" role="group" aria-label="Quick add water">
-    <button type="button" class="dock-item" data-add="250">
-      <span class="dock-icon" aria-hidden="true">
-        <img src="cup.png" alt="" class="dock-img" />
-      </span>
-      <span class="dock-label">250ml</span>
-    </button>
+  <div class="bottom-controls">
+    <img src="pengiun.png" alt="" class="mascot-penguin" aria-hidden="true" />
 
-    <button type="button" class="dock-item" data-add="500">
-      <span class="dock-icon" aria-hidden="true">
-        <img src="bottle.png" alt="" class="dock-img" />
-      </span>
-      <span class="dock-label">500ml</span>
-    </button>
+    <div class="quick-dock" role="group" aria-label="Quick add water">
+      <button type="button" class="dock-item" data-add="250">
+        <span class="dock-icon" aria-hidden="true">
+          <img src="cup.png" alt="" class="dock-img" />
+        </span>
+        <span class="dock-label">250ml</span>
+      </button>
 
-    <button type="button" class="dock-item" data-add="1000">
-      <span class="dock-icon" aria-hidden="true">
-        <img src="jug.png" alt="" class="dock-img" />
-      </span>
-      <span class="dock-label">1L</span>
-    </button>
-  </div>
+      <button type="button" class="dock-item" data-add="500">
+        <span class="dock-icon" aria-hidden="true">
+          <img src="bottle.png" alt="" class="dock-img" />
+        </span>
+        <span class="dock-label">500ml</span>
+      </button>
 
-  <div class="secondary-actions">
-    <button type="button" id="undo-btn" class="btn btn-ghost">Undo</button>
-    <button type="button" id="reset-btn" class="btn btn-ghost">Reset</button>
+      <button type="button" class="dock-item" data-add="1000">
+        <span class="dock-icon" aria-hidden="true">
+          <img src="jug.png" alt="" class="dock-img" />
+        </span>
+        <span class="dock-label">1L</span>
+      </button>
+    </div>
+
+    <div class="secondary-actions">
+      <button type="button" id="undo-btn" class="btn btn-ghost">Undo</button>
+      <button type="button" id="reset-btn" class="btn btn-ghost">Reset</button>
+    </div>
   </div>
 </section>
 
