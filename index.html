@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Starter PWA" />
+  <title>Starter PWA</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="apple-touch-icon" href="bottle.png" />
+</head>
+
+<body>
+  <main class="page">
+    <header class="title-box">
+  <p class="eyebrow" id="today-date"></p>
+  <h1>Water Tracker</h1>
+</header>
+
+<section class="tracker-card">
+  <div class="ring-wrap">
+    <svg class="water-ring" viewBox="0 0 160 160" aria-label="Daily water progress">
+      <circle class="ring-bg" cx="80" cy="80" r="66" />
+      <circle id="ring-fill" class="ring-fill" cx="80" cy="80" r="66" />
+    </svg>
+    <div class="ring-label">
+      <div class="stats"><span id="current-amount">0</span> ml</div>
+      <div class="ring-sub">of <span id="goal-amount">3000</span> ml</div>
+    </div>
+  </div>
+
+  <div class="quick-dock" role="group" aria-label="Quick add water">
+    <button type="button" class="dock-item" data-add="250">
+      <span class="dock-icon" aria-hidden="true">
+        <img src="cup.png" alt="" class="dock-img" />
+      </span>
+      <span class="dock-label">250ml</span>
+    </button>
+
+    <button type="button" class="dock-item" data-add="500">
+      <span class="dock-icon" aria-hidden="true">
+        <img src="bottle.png" alt="" class="dock-img" />
+      </span>
+      <span class="dock-label">500ml</span>
+    </button>
+
+    <button type="button" class="dock-item" data-add="1000">
+      <span class="dock-icon" aria-hidden="true">
+        <img src="jug.png" alt="" class="dock-img" />
+      </span>
+      <span class="dock-label">1L</span>
+    </button>
+  </div>
+
+  <div class="secondary-actions">
+    <button type="button" id="undo-btn" class="btn btn-ghost">Undo</button>
+    <button type="button" id="reset-btn" class="btn btn-ghost">Reset</button>
+  </div>
+</section>
+
+    
+
+
+  </main>
+
+
+
+
+  <script src="app.js"></script>
+</body>
+</html>
